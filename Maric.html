@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dominik je sladak</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        function poruka() {
+            alert("Pop rock škola");
+        }
+
+        function uvecajSliku(src) {
+            document.getElementById("overlay").style.display = "flex";
+            document.getElementById("zoomedImg").src = src;
+        }
+
+        function zatvoriSliku() {
+            document.getElementById("overlay").style.display = "none";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Marić je sladak ❤️</h1>
+
+    <div class="slike">
+        <img src="images (1).jpeg" onclick="uvecajSliku(this.src)">
+    </div>
+
+    <button onclick="poruka()">Klikni me</button>
+
+    <!-- Tekst ispod gumba -->
+    <a href="Erik.html" class="tekstIspod">
+        Marić je još slađi 💕❤️
+    </a>
+
+    <!-- Overlay za zoom -->
+    <div class="overlay" id="overlay" onclick="zatvoriSliku()">
+        <img id="zoomedImg">
+    </div>
+
+</body>
+</html>

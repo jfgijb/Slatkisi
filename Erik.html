@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erik je sladak</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        function poruka() {
+            alert("Penis");
+        }
+
+        function uvecajSliku(src) {
+            document.getElementById("overlay").style.display = "flex";
+            document.getElementById("zoomedImg").src = src;
+        }
+
+        function zatvoriSliku() {
+            document.getElementById("overlay").style.display = "none";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Erik je Penis ❤️</h1>
+
+    <div class="slike">
+        <img src="preuzmi.jpeg" onclick="uvecajSliku(this.src)">
+        <img src="images (12).jpeg" onclick="uvecajSliku(this.src)">
+        <img src="erik.png" onclick="uvecajSliku(this.src)">
+        <img src="penis.png" onclick="uvecajSliku(this.src)">
+    </div>
+
+    <button onclick="poruka()">Klikni me</button>
+    
+    <!-- Overlay za zoom -->
+    <div class="overlay" id="overlay" onclick="zatvoriSliku()">
+        <img id="zoomedImg">
+    </div>
+
+</body>
+</html>

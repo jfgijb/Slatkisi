@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrej Hotic je sladak</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        function poruka() {
+            alert("Maks Butkovic je sladak 😄");
+        }
+
+        function uvecajSliku(src) {
+            document.getElementById("overlay").style.display = "flex";
+            document.getElementById("zoomedImg").src = src;
+        }
+
+        function zatvoriSliku() {
+            document.getElementById("overlay").style.display = "none";
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>Maks Butković je sladak ❤️</h1>
+
+    <div class="slike">
+        <img src="589896079_1367363888517072_6428312085669027108_n.jpg" onclick="uvecajSliku(this.src)">
+        <img src="592057994_1367364145183713_5011771530533080032_n.jpg" onclick="uvecajSliku(this.src)">
+    </div>
+
+    <button onclick="poruka()">Klikni me</button>
+
+    <!-- Tekst ispod gumba -->
+    <a href="Nilko.html" class="tekstIspod">
+        Nilko je još slađi 💕❤️
+    </a>
+
+    <!-- Overlay za zoom -->
+    <div class="overlay" id="overlay" onclick="zatvoriSliku()">
+        <img id="zoomedImg">
+    </div>
+
+</body>
+</html>
